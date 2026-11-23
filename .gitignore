@@ -1,0 +1,5 @@
+tools/logisim/
+__pycache__/
+*.pyc
+tests/results/*.log
+tests/cal.circ
