@@ -30,6 +30,7 @@ def chronos_core(b):
     c.text(1700, 68, 'reaches KEY_ROUTER and DISPLAY_CONTROLLER - never CLOCK, ALARM, STOPWATCH or COUNTDOWN.', 12)
     c.text(1700, 86, 'That is why every function keeps running in the background (feature #27 frame buses carry the times).', 12)
     c.text(1700, 104, 'These rules are PROVEN on the saved file by tools/check_design.py (feature #28).', 12)
+    c.step('PINS')
     for i, k in enumerate(['CLK', 'RST'] + KEYS + SWITCHES):
         c.pin_in(k, 120, 140 + 40 * i)
     for i, (lbl, w, net) in enumerate(CORE_OUTS):
@@ -61,27 +62,34 @@ def chronos_core(b):
 
 def panel(core):
     c = Circuit('main', sim_freq=64.0)
+    c.auto_steps = False
+    c.step('TITLE + OPERATING NOTE')
     c.text(620, 30, 'CHRONOS  -  multi-function digital clock  (evolution of my Lab 4 clock)', 22, bold=True)
     c.text(620, 62, 'BEFORE USE:  Simulate > Auto-Tick Frequency = 64 Hz,  then Simulate > Auto-Tick Enabled (Ctrl+K).'
            '   The Clock then runs at 32 Hz = real time.', 12)
     # master clock + reset
+    c.step('MASTER CLOCK + RESET ALL')
     c.text(110, 105, 'MASTER CLOCK', 12, bold=True)
     c.clock(110, 130, 'CLK', 'CLK_32HZ')
     c.button(110, 190, 'RST', None, '#ff0000')
     c.text(80, 225, 'RESET ALL', 11, bold=True)
     # ---------------------------------------------------------------- display
+    c.step('+1 SETTING KEYS (one above each digit)')
     c.text(535, 160, 'HOURS          MINUTES          SECONDS', 13, bold=True)
     xs = {'H10': 370, 'H1': 420, 'M10': 510, 'M1': 560, 'S10': 650, 'S1': 700}
     for i, (k, x) in enumerate(xs.items()):
         c.button(x, 240, 'K_' + k, None, '#c0c0c0', facing='N', length=20 + 25 * (i % 2))
         c.text(x, 280, '+1', 11, bold=True)
+    c.step('MODE LEGEND (two 7-segment displays)')
     c.seg7(200, 300, 'LEG1')
     c.seg7(250, 300, 'LEG2')
     c.text(232, 450, 'MODE', 11)
+    c.step('MAIN DIGITS (hex digit displays)')
     for i, (k, x) in enumerate(xs.items()):
         c.hexdisp(x, 360, 'D_' + k, dp='DP' if k == 'S1' else None, length=20 + 25 * (i % 2))
     c.hexdisp(780, 360, 'D_T')
     c.text(780, 450, '1/10 s', 11)
+    c.step('COLONS (four LEDs on one tunnel)')
     for x in (460, 600):                                  # the two colons
         c.led(x, 320, None, stub=False)
         c.wire((x, 320), (x, 290))
@@ -89,14 +97,17 @@ def panel(core):
         c.led(x, 345, None, stub=False)
         c.wire((x, 345), (x, 430))
         c.tunnel('COLON', x, 430, 'N')
+    c.step('A/P INDICATOR (7-segment display)')
     c.seg7(830, 300, 'AP')
     c.text(850, 450, 'AM/PM', 11)
+    c.step('STATUS LIGHTS (ERROR, 24-HOUR, SETTING CLOCK)')
     c.text(1060, 300, 'STATUS LIGHTS (#21)', 11, bold=True)
     for i, (net, cap, col) in enumerate([('LED_ERR', 'ERROR', '#ff0000'), ('LED_24H', '24-HOUR', None),
                                          ('LED_SET', 'SETTING CLOCK', None)]):
         c.led(1010, 320 + 30 * i, net, color=col)
         c.text(1040, 325 + 30 * i, cap, 11, halign='left')
     # ------------------------------------------------------------ PiP display
+    c.step('BACKGROUND TIMER DISPLAY (picture-in-picture)')
     c.text(520, 485, 'BACKGROUND TIMER  (picture-in-picture, #22)', 12, bold=True)
     for i, (k, x) in enumerate((('P1', 420), ('P2', 470), ('P3', 550), ('P4', 600))):
         c.hexdisp(x, 600, k, length=20 + 25 * (i % 2))
@@ -111,6 +122,7 @@ def panel(core):
     c.led(720, 585, 'PIP_SW')
     c.text(750, 590, 'showing STOPWATCH', 11, halign='left')
     # -------------------------------------------------------------- mode keys
+    c.step('MODE KEYS + MODE LIGHTS')
     c.text(110, 745, 'SHOW:', 13, bold=True)
     for i, (k, cap, led) in enumerate([('K_CLOCK', 'CLOCK', 'LED_CLOCK'), ('K_ALARM', 'ALARM', 'LED_ALARM'),
                                        ('K_SW', 'STOPWATCH', 'LED_SW'), ('K_CD', 'TIMER', 'LED_CD')]):
@@ -131,11 +143,13 @@ def panel(core):
         c.switch(x, y, net)
         c.text(x - 30, y + 5, cap, 11, halign='right')
 
+    c.step('CLOCK CONTROLS')
     c.text(150, 840, 'CLOCK', 14, bold=True)
     toggle(200, 880, 'SW_SET', 'SET (stop + edit)')
     toggle(200, 940, 'SW_24H', '24-HOUR')
     c.text(150, 990, 'SET on: +1 keys edit the', 10)
     c.text(150, 1005, 'clock; seconds stop.', 10)
+    c.step('ALARM CONTROLS + LIGHTS')
     c.text(450, 840, 'ALARM', 14, bold=True)
     toggle(480, 880, 'SW_ARM', 'ALARM ON')
     btn(480, 940, 'K_COPY', 'COPY TIME')
@@ -143,12 +157,14 @@ def panel(core):
     lamp(420, 1050, 'LED_ARMED', 'ARMED')
     lamp(420, 1080, 'LED_RING', 'RINGING (2 Hz)', '#ff0000')
     lamp(420, 1110, 'LED_MISSED', 'MISSED', '#ff8000')
+    c.step('STOPWATCH CONTROLS + LIGHTS')
     c.text(720, 840, 'STOPWATCH', 14, bold=True)
     btn(740, 890, 'K_SW_SS', 'START/STOP', '#00c000')
     btn(740, 950, 'K_SW_SPLIT', 'SPLIT')
     btn(740, 1010, 'K_SW_RST', 'RESET', '#ffff00')
     lamp(680, 1050, 'LED_SW_RUN', 'RUNNING', '#00c000')
     lamp(680, 1080, 'LED_SPLIT', 'SPLIT HELD')
+    c.step('TIMER CONTROLS + LIGHTS')
     c.text(990, 840, 'TIMER (countdown)', 14, bold=True)
     btn(1010, 890, 'K_CD_SS', 'START/PAUSE', '#00c000')
     btn(1010, 950, 'K_CD_RST', 'RESET', '#ffff00')
@@ -156,6 +172,7 @@ def panel(core):
     lamp(950, 1080, 'LED_CD_PAUSE', 'PAUSED')
     lamp(950, 1110, 'LED_CD_DONE', 'DONE (4 Hz)', '#ff0000')
     # ------------------------------------------------------------------ core
+    c.step('CHRONOS_CORE INSTANCE')
     c.text(1850, 90, 'CHRONOS_CORE  (double-click / right-click > View to open the motherboard)', 12, bold=True)
     core_conns = {k: k for k in ['CLK', 'RST'] + KEYS + SWITCHES}
     core_conns.update({lbl: lbl for (lbl, _, _) in CORE_OUTS})

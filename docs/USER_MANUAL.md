@@ -3,7 +3,8 @@
 ## 1. Before you start
 
 1. Open `CHRONOS.circ` in Logisim-Evolution 5.0.0.
-2. **Simulate ▸ Auto-Tick Frequency ▸ 64 Hz** (this gives the 32 Hz clock = real seconds).
+2. Check **Simulate ▸ Auto-Tick Frequency** is **64 Hz** (the file is saved at 64 Hz and Logisim
+   normally selects it for you; this gives the 32 Hz clock = real seconds).
 3. **Simulate ▸ Auto-Tick Enabled** (Ctrl+K).
 4. Choose the **hand / poke tool** (top-left of the toolbar). Click a button to press it, and click a
    switch to flip it between 0 and 1.
@@ -35,6 +36,9 @@ anything.
 ## 4. Setting the clock
 
 1. Turn **SET** on (switch in the CLOCK group). The seconds stop and SETTING CLOCK lights.
+   SET freezes the seconds where they are, so if the clock has been running they are not 00:
+   press **RESET ALL** now (the clock clears to `12:00:00 A` and stays frozen because SET is on),
+   or bring the seconds to 00 with the seconds-units +1 key.
 2. In CLOCK mode, press a **+1** key above a digit to add one to that digit.
    * Digits wrap without carrying (e.g. minutes units 9 → 0 does not change the tens).
    * Hours can never show 24–29: units wrap 3 → 0 when the tens is 2. If tens goes 1 → 2 while
@@ -104,7 +108,7 @@ less than 2 min 30 s.
 
 | Step | Do this | You should see |
 |---|---|---|
-| 1 | Turn SET on. +1 keys: hours tens ×1, hours units ×4, minutes tens ×2, minutes units ×3. Turn SET off when the real time is 14:23:00 | ` 2:23:00 P`, then counting |
+| 1 | Turn SET on and press RESET ALL. +1 keys: hours tens ×1, hours units ×4, minutes tens ×2, minutes units ×3. Turn SET off when the real time is 14:23:00 | ` 2:23:00 P`, then counting |
 | 2 | Turn 24-HOUR on … then off | `14:23:xx`, then ` 2:23:xx P` |
 | 3 | Press ALARM, COPY TIME, then +1 on minutes units / seconds tens / seconds units until it reads 14:25:30 (= start + 2:30). Turn ALARM ON | `AL  2:25:30 P`, ARMED lit |
 | 4 | Press STOPWATCH, then START/STOP | Stopwatch counting, RUNNING lit |

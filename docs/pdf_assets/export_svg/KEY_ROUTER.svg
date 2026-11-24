@@ -1,0 +1,693 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="1002" version="1.1" viewBox="0 0 1791 1002" width="1791">
+   <path d="M769,426 H789" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M769,466 H789" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M839,376 H859" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,986 H389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,546 H389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,586 H389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,946 H389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M439,376 H459" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M439,496 H459" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M439,896 H459" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1369,426 H1389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1369,466 H1389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1439,376 H1459" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1069,286 H1089" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1069,326 H1089" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1069,566 H1089" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1069,606 H1089" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1139,236 H1159" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1139,516 H1159" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M109,381 H139" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M109,421 H139" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M109,461 H139" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M109,501 H139" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M109,541 H139" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M109,581 H139" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M109,101 H139" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M109,141 H139" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M109,181 H139" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M109,221 H139" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M109,261 H139" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M109,301 H139" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M109,341 H139" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M389,431 H409" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M439,761 H459" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M769,396 H789" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M839,306 H859" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M839,586 H859" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M769,356 H789" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,356 H389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,396 H389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,476 H389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M439,306 H459" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,516 H389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,876 H389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,916 H389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M439,706 H459" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M439,826 H459" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1369,356 H1389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1369,396 H1389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1439,306 H1459" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1439,586 H1459" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1069,216 H1089" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1069,256 H1089" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1069,496 H1089" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1069,536 H1089" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1139,446 H1159" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M389,761 H409" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1659,381 H1689" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1659,221 H1689" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1659,101 H1689" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1659,141 H1689" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1659,181 H1689" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1659,261 H1689" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1659,301 H1689" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1659,341 H1689" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1659,421 H1689" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1659,461 H1689" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1659,501 H1689" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1659,541 H1689" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1659,581 H1689" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1659,621 H1689" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1659,661 H1689" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1659,701 H1689" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1659,741 H1689" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1659,781 H1689" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1659,821 H1689" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1659,861 H1689" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M839,236 H859" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M769,566 H789" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M769,606 H789" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M839,516 H859" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M769,286 H789" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M769,326 H789" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,286 H389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,326 H389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,686 H389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M439,236 H459" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,566 H394" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,726 H389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,806 H389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,846 H389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M439,636 H459" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1369,286 H1389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1369,326 H1389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1369,566 H1389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1369,606 H1389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1439,236 H1459" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1439,516 H1459" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1069,426 H1089" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1069,466 H1089" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1139,376 H1159" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M769,496 H789" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M769,536 H789" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M839,446 H859" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M769,216 H789" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M769,256 H789" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,216 H389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,256 H389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,376 H394" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,496 H394" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,616 H389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M369,656 H389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M439,566 H459" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M439,966 H459" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1369,216 H1389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1369,256 H1389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1369,496 H1389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1369,536 H1389" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1439,446 H1459" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1069,356 H1089" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1069,396 H1089" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1139,306 H1159" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1139,586 H1159" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M439,431 H459" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="576" y="21">KEY_ROUTER  -  "you can only edit what you can see"</text>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="536" y="41">The six up-arrow keys go ONLY to the function on screen:  CLOCK (needs SET switch on),</text>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="535" y="61">ALARM, or TIMER (only while the timer is idle).  Anything else is refused -&gt; ERR_KEY (#24).</text>
+   <rect fill="none" height="18" stroke="#000000" stroke-linecap="square" stroke-width="2" width="18" x="91" y="93"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="93" y="107">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="27" y="109">UP_H10</text>
+   <circle cx="109" cy="101" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="144" y="107">UP_H10</text>
+   <path d="M143,88 H207 V114 H143 V111 L139,101 L143,91 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="139" cy="101" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <rect fill="none" height="18" stroke="#000000" stroke-linecap="square" stroke-width="2" width="18" x="91" y="133"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="93" y="147">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="38" y="149">UP_H1</text>
+   <circle cx="109" cy="141" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="144" y="147">UP_H1</text>
+   <path d="M143,128 H196 V154 H143 V151 L139,141 L143,131 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="139" cy="141" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <rect fill="none" height="18" stroke="#000000" stroke-linecap="square" stroke-width="2" width="18" x="91" y="173"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="93" y="187">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="24" y="189">UP_M10</text>
+   <circle cx="109" cy="181" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="144" y="187">UP_M10</text>
+   <path d="M143,168 H210 V194 H143 V191 L139,181 L143,171 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="139" cy="181" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <rect fill="none" height="18" stroke="#000000" stroke-linecap="square" stroke-width="2" width="18" x="91" y="213"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="93" y="227">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="35" y="229">UP_M1</text>
+   <circle cx="109" cy="221" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="144" y="227">UP_M1</text>
+   <path d="M143,208 H199 V234 H143 V231 L139,221 L143,211 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="139" cy="221" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <rect fill="none" height="18" stroke="#000000" stroke-linecap="square" stroke-width="2" width="18" x="91" y="253"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="93" y="267">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="29" y="269">UP_S10</text>
+   <circle cx="109" cy="261" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="144" y="267">UP_S10</text>
+   <path d="M143,248 H205 V274 H143 V271 L139,261 L143,251 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="139" cy="261" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <rect fill="none" height="18" stroke="#000000" stroke-linecap="square" stroke-width="2" width="18" x="91" y="293"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="93" y="307">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="40" y="309">UP_S1</text>
+   <circle cx="109" cy="301" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="144" y="307">UP_S1</text>
+   <path d="M143,288 H194 V314 H143 V311 L139,301 L143,291 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="139" cy="301" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <rect fill="none" height="18" stroke="#000000" stroke-linecap="square" stroke-width="2" width="18" x="91" y="333"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="93" y="347">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="23" y="349">P_COPY</text>
+   <circle cx="109" cy="341" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="144" y="347">P_COPY</text>
+   <path d="M143,328 H211 V354 H143 V351 L139,341 L143,331 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="139" cy="341" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <rect fill="none" height="18" stroke="#000000" stroke-linecap="square" stroke-width="2" width="18" x="91" y="373"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="93" y="387">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="7" y="389">M_CLOCK</text>
+   <circle cx="109" cy="381" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="144" y="387">M_CLOCK</text>
+   <path d="M143,368 H227 V394 H143 V391 L139,381 L143,371 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="139" cy="381" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <rect fill="none" height="18" stroke="#000000" stroke-linecap="square" stroke-width="2" width="18" x="91" y="413"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="93" y="427">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="5" y="429">M_ALARM</text>
+   <circle cx="109" cy="421" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="144" y="427">M_ALARM</text>
+   <path d="M143,408 H229 V434 H143 V431 L139,421 L143,411 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="139" cy="421" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <rect fill="none" height="18" stroke="#000000" stroke-linecap="square" stroke-width="2" width="18" x="91" y="453"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="93" y="467">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="37" y="469">M_SW</text>
+   <circle cx="109" cy="461" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="144" y="467">M_SW</text>
+   <path d="M143,448 H197 V474 H143 V471 L139,461 L143,451 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="139" cy="461" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <rect fill="none" height="18" stroke="#000000" stroke-linecap="square" stroke-width="2" width="18" x="91" y="493"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="93" y="507">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="40" y="509">M_CD</text>
+   <circle cx="109" cy="501" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="144" y="507">M_CD</text>
+   <path d="M143,488 H194 V514 H143 V511 L139,501 L143,491 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="139" cy="501" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <rect fill="none" height="18" stroke="#000000" stroke-linecap="square" stroke-width="2" width="18" x="91" y="533"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="93" y="547">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="38" y="549">S_SET</text>
+   <circle cx="109" cy="541" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="144" y="547">S_SET</text>
+   <path d="M143,528 H196 V554 H143 V551 L139,541 L143,531 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="139" cy="541" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <rect fill="none" height="18" stroke="#000000" stroke-linecap="square" stroke-width="2" width="18" x="91" y="573"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="93" y="587">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="19" y="589">CD_IDLE</text>
+   <circle cx="109" cy="581" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="144" y="587">CD_IDLE</text>
+   <path d="M143,568 H215 V594 H143 V591 L139,581 L143,571 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="139" cy="581" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="1700" cy="102" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="1693" y="107">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1711" y="109">UPC_H10</text>
+   <circle cx="1689" cy="101" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1582" y="107">UPC_H10</text>
+   <path d="M1579,88 H1656 V91 L1660,101 L1656,111 V114 H1579 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1659" cy="101" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="1700" cy="142" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="1693" y="147">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1711" y="149">UPC_H1</text>
+   <circle cx="1689" cy="141" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1593" y="147">UPC_H1</text>
+   <path d="M1590,128 H1656 V131 L1660,141 L1656,151 V154 H1590 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1659" cy="141" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="1700" cy="182" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="1693" y="187">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1711" y="189">UPC_M10</text>
+   <circle cx="1689" cy="181" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1579" y="187">UPC_M10</text>
+   <path d="M1576,168 H1656 V171 L1660,181 L1656,191 V194 H1576 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1659" cy="181" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="1700" cy="222" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="1693" y="227">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1711" y="229">UPC_M1</text>
+   <circle cx="1689" cy="221" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1590" y="227">UPC_M1</text>
+   <path d="M1587,208 H1656 V211 L1660,221 L1656,231 V234 H1587 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1659" cy="221" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="1700" cy="262" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="1693" y="267">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1711" y="269">UPC_S10</text>
+   <circle cx="1689" cy="261" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1584" y="267">UPC_S10</text>
+   <path d="M1581,248 H1656 V251 L1660,261 L1656,271 V274 H1581 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1659" cy="261" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="1700" cy="302" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="1693" y="307">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1711" y="309">UPC_S1</text>
+   <circle cx="1689" cy="301" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1595" y="307">UPC_S1</text>
+   <path d="M1592,288 H1656 V291 L1660,301 L1656,311 V314 H1592 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1659" cy="301" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="1700" cy="342" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="1693" y="347">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1711" y="349">UPA_H10</text>
+   <circle cx="1689" cy="341" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1582" y="347">UPA_H10</text>
+   <path d="M1579,328 H1656 V331 L1660,341 L1656,351 V354 H1579 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1659" cy="341" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="1700" cy="382" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="1693" y="387">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1711" y="389">UPA_H1</text>
+   <circle cx="1689" cy="381" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1593" y="387">UPA_H1</text>
+   <path d="M1590,368 H1656 V371 L1660,381 L1656,391 V394 H1590 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1659" cy="381" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="1700" cy="422" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="1693" y="427">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1711" y="429">UPA_M10</text>
+   <circle cx="1689" cy="421" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1579" y="427">UPA_M10</text>
+   <path d="M1576,408 H1656 V411 L1660,421 L1656,431 V434 H1576 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1659" cy="421" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="1700" cy="462" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="1693" y="467">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1711" y="469">UPA_M1</text>
+   <circle cx="1689" cy="461" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1590" y="467">UPA_M1</text>
+   <path d="M1587,448 H1656 V451 L1660,461 L1656,471 V474 H1587 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1659" cy="461" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="1700" cy="502" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="1693" y="507">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1711" y="509">UPA_S10</text>
+   <circle cx="1689" cy="501" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1584" y="507">UPA_S10</text>
+   <path d="M1581,488 H1656 V491 L1660,501 L1656,511 V514 H1581 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1659" cy="501" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="1700" cy="542" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="1693" y="547">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1711" y="549">UPA_S1</text>
+   <circle cx="1689" cy="541" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1595" y="547">UPA_S1</text>
+   <path d="M1592,528 H1656 V531 L1660,541 L1656,551 V554 H1592 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1659" cy="541" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="1700" cy="582" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="1693" y="587">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1711" y="589">UPT_H10</text>
+   <circle cx="1689" cy="581" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1583" y="587">UPT_H10</text>
+   <path d="M1580,568 H1656 V571 L1660,581 L1656,591 V594 H1580 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1659" cy="581" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="1700" cy="622" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="1693" y="627">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1711" y="629">UPT_H1</text>
+   <circle cx="1689" cy="621" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1594" y="627">UPT_H1</text>
+   <path d="M1591,608 H1656 V611 L1660,621 L1656,631 V634 H1591 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1659" cy="621" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="1700" cy="662" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="1693" y="667">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1711" y="669">UPT_M10</text>
+   <circle cx="1689" cy="661" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1580" y="667">UPT_M10</text>
+   <path d="M1577,648 H1656 V651 L1660,661 L1656,671 V674 H1577 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1659" cy="661" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="1700" cy="702" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="1693" y="707">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1711" y="709">UPT_M1</text>
+   <circle cx="1689" cy="701" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1591" y="707">UPT_M1</text>
+   <path d="M1588,688 H1656 V691 L1660,701 L1656,711 V714 H1588 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1659" cy="701" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="1700" cy="742" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="1693" y="747">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1711" y="749">UPT_S10</text>
+   <circle cx="1689" cy="741" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1585" y="747">UPT_S10</text>
+   <path d="M1582,728 H1656 V731 L1660,741 L1656,751 V754 H1582 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1659" cy="741" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="1700" cy="782" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="1693" y="787">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1711" y="789">UPT_S1</text>
+   <circle cx="1689" cy="781" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1596" y="787">UPT_S1</text>
+   <path d="M1593,768 H1656 V771 L1660,781 L1656,791 V794 H1593 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1659" cy="781" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="1700" cy="822" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="1693" y="827">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1711" y="829">COPY_A</text>
+   <circle cx="1689" cy="821" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1588" y="827">COPY_A</text>
+   <path d="M1585,808 H1656 V811 L1660,821 L1656,831 V834 H1585 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1659" cy="821" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="1700" cy="862" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="1693" y="867">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1711" y="869">ERR_KEY</text>
+   <circle cx="1689" cy="861" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1580" y="867">ERR_KEY</text>
+   <path d="M1577,848 H1656 V851 L1660,861 L1656,871 V874 H1577 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1659" cy="861" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M414,261 A25,25 90 0,0 414,211" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M414,211 H390 V261 H414" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="284" y="222">M_CLOCK</text>
+   <path d="M281,203 H366 V206 L370,216 L366,226 V229 H281 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="216" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="315" y="262">S_SET</text>
+   <path d="M312,243 H366 V246 L370,256 L366,266 V269 H312 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="256" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="464" y="242">CLK_EDIT</text>
+   <path d="M463,223 H546 V249 H463 V246 L459,236 L463,226 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="459" cy="236" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M414,331 A25,25 90 0,0 414,281" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M414,281 H390 V331 H414" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="317" y="292">M_CD</text>
+   <path d="M314,273 H366 V276 L370,286 L366,296 V299 H314 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="286" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="296" y="332">CD_IDLE</text>
+   <path d="M293,313 H366 V316 L370,326 L366,336 V339 H293 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="326" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="464" y="312">CD_EDIT</text>
+   <path d="M463,293 H537 V319 H463 V316 L459,306 L463,296 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="459" cy="306" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M439,376 Q419,351 389,351 Q402,376 389,401 Q419,401 439,376 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="285" y="362">CLK_EDIT</text>
+   <path d="M282,343 H366 V346 L370,356 L366,366 V369 H282 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="356" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="282" y="382">M_ALARM</text>
+   <path d="M279,363 H366 V366 L370,376 L366,386 V389 H279 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="376" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="294" y="402">CD_EDIT</text>
+   <path d="M291,383 H366 V386 L370,396 L366,406 V409 H291 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="396" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="464" y="382">EDIT_OK</text>
+   <path d="M463,363 H537 V389 H463 V386 L459,376 L463,366 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="459" cy="376" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M429,431 L410,424 V438 L429,431" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="434" cy="431" fill="none" r="4.5" stroke="#000000" stroke-width="2"/>
+   <circle cx="439" cy="431" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="409" cy="431" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="314" y="437">EDIT_OK</text>
+   <path d="M311,418 H386 V421 L390,431 L386,441 V444 H311 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="389" cy="431" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="464" y="437">NO_EDIT</text>
+   <path d="M463,418 H537 V444 H463 V441 L459,431 L463,421 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="459" cy="431" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M439,496 Q419,471 389,471 Q402,496 389,521 Q419,521 439,496 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="304" y="482">UP_H10</text>
+   <path d="M301,463 H366 V466 L370,476 L366,486 V489 H301 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="476" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="315" y="502">UP_H1</text>
+   <path d="M312,483 H366 V486 L370,496 L366,506 V509 H312 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="496" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="301" y="522">UP_M10</text>
+   <path d="M298,503 H366 V506 L370,516 L366,526 V529 H298 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="516" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="464" y="502">ANY_A</text>
+   <path d="M463,483 H523 V509 H463 V506 L459,496 L463,486 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="459" cy="496" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M439,566 Q419,541 389,541 Q402,566 389,591 Q419,591 439,566 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="312" y="552">UP_M1</text>
+   <path d="M309,533 H366 V536 L370,546 L366,556 V559 H309 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="546" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="306" y="572">UP_S10</text>
+   <path d="M303,553 H366 V556 L370,566 L366,576 V579 H303 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="566" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="317" y="592">UP_S1</text>
+   <path d="M314,573 H366 V576 L370,586 L366,596 V599 H314 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="586" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="464" y="572">ANY_B</text>
+   <path d="M463,553 H522 V579 H463 V576 L459,566 L463,556 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="459" cy="566" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M439,636 Q419,611 389,611 Q402,636 389,661 Q419,661 439,636 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="308" y="622">ANY_A</text>
+   <path d="M305,603 H366 V606 L370,616 L366,626 V629 H305 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="616" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="309" y="662">ANY_B</text>
+   <path d="M306,643 H366 V646 L370,656 L366,666 V669 H306 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="656" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="464" y="642">ANY_UP</text>
+   <path d="M463,623 H533 V649 H463 V646 L459,636 L463,626 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="459" cy="636" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M414,731 A25,25 90 0,0 414,681" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M414,681 H390 V731 H414" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="298" y="692">ANY_UP</text>
+   <path d="M295,673 H366 V676 L370,686 L366,696 V699 H295 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="686" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="294" y="732">NO_EDIT</text>
+   <path d="M291,713 H366 V716 L370,726 L366,736 V739 H291 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="726" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="464" y="712">ERR_UP</text>
+   <path d="M463,693 H529 V719 H463 V716 L459,706 L463,696 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="459" cy="706" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M429,761 L410,754 V768 L429,761" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="434" cy="761" fill="none" r="4.5" stroke="#000000" stroke-width="2"/>
+   <circle cx="439" cy="761" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="409" cy="761" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="302" y="767">M_ALARM</text>
+   <path d="M299,748 H386 V751 L390,761 L386,771 V774 H299 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="389" cy="761" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="464" y="767">nM_ALARM</text>
+   <path d="M463,748 H559 V774 H463 V771 L459,761 L463,751 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="459" cy="761" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M414,851 A25,25 90 0,0 414,801" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M414,801 H390 V851 H414" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="300" y="812">P_COPY</text>
+   <path d="M297,793 H366 V796 L370,806 L366,816 V819 H297 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="806" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="282" y="852">M_ALARM</text>
+   <path d="M279,833 H366 V836 L370,846 L366,856 V859 H279 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="846" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="464" y="832">COPY_A</text>
+   <path d="M463,813 H533 V839 H463 V836 L459,826 L463,816 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="459" cy="826" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M414,921 A25,25 90 0,0 414,871" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M414,871 H390 V921 H414" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="300" y="882">P_COPY</text>
+   <path d="M297,863 H366 V866 L370,876 L366,886 V889 H297 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="876" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="272" y="922">nM_ALARM</text>
+   <path d="M269,903 H366 V906 L370,916 L366,926 V929 H269 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="916" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="464" y="902">ERR_COPY</text>
+   <path d="M463,883 H553 V909 H463 V906 L459,896 L463,886 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="459" cy="896" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M439,966 Q419,941 389,941 Q402,966 389,991 Q419,991 439,966 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="302" y="952">ERR_UP</text>
+   <path d="M299,933 H366 V936 L370,946 L366,956 V959 H299 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="946" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="278" y="992">ERR_COPY</text>
+   <path d="M275,973 H366 V976 L370,986 L366,996 V999 H275 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="369" cy="986" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="464" y="972">ERR_KEY</text>
+   <path d="M463,953 H541 V979 H463 V976 L459,966 L463,956 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="459" cy="966" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M814,261 A25,25 90 0,0 814,211" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M814,211 H790 V261 H814" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="704" y="222">UP_H10</text>
+   <path d="M701,203 H766 V206 L770,216 L766,226 V229 H701 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="769" cy="216" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="685" y="262">CLK_EDIT</text>
+   <path d="M682,243 H766 V246 L770,256 L766,266 V269 H682 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="769" cy="256" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="864" y="242">UPC_H10</text>
+   <path d="M863,223 H939 V249 H863 V246 L859,236 L863,226 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="859" cy="236" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M814,331 A25,25 90 0,0 814,281" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M814,281 H790 V331 H814" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="715" y="292">UP_H1</text>
+   <path d="M712,273 H766 V276 L770,286 L766,296 V299 H712 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="769" cy="286" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="685" y="332">CLK_EDIT</text>
+   <path d="M682,313 H766 V316 L770,326 L766,336 V339 H682 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="769" cy="326" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="864" y="312">UPC_H1</text>
+   <path d="M863,293 H928 V319 H863 V316 L859,306 L863,296 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="859" cy="306" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M814,401 A25,25 90 0,0 814,351" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M814,351 H790 V401 H814" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="701" y="362">UP_M10</text>
+   <path d="M698,343 H766 V346 L770,356 L766,366 V369 H698 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="769" cy="356" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="685" y="402">CLK_EDIT</text>
+   <path d="M682,383 H766 V386 L770,396 L766,406 V409 H682 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="769" cy="396" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="864" y="382">UPC_M10</text>
+   <path d="M863,363 H942 V389 H863 V386 L859,376 L863,366 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="859" cy="376" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M814,471 A25,25 90 0,0 814,421" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M814,421 H790 V471 H814" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="712" y="432">UP_M1</text>
+   <path d="M709,413 H766 V416 L770,426 L766,436 V439 H709 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="769" cy="426" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="685" y="472">CLK_EDIT</text>
+   <path d="M682,453 H766 V456 L770,466 L766,476 V479 H682 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="769" cy="466" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="864" y="452">UPC_M1</text>
+   <path d="M863,433 H931 V459 H863 V456 L859,446 L863,436 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="859" cy="446" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M814,541 A25,25 90 0,0 814,491" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M814,491 H790 V541 H814" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="706" y="502">UP_S10</text>
+   <path d="M703,483 H766 V486 L770,496 L766,506 V509 H703 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="769" cy="496" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="685" y="542">CLK_EDIT</text>
+   <path d="M682,523 H766 V526 L770,536 L766,546 V549 H682 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="769" cy="536" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="864" y="522">UPC_S10</text>
+   <path d="M863,503 H937 V529 H863 V526 L859,516 L863,506 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="859" cy="516" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M814,611 A25,25 90 0,0 814,561" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M814,561 H790 V611 H814" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="717" y="572">UP_S1</text>
+   <path d="M714,553 H766 V556 L770,566 L766,576 V579 H714 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="769" cy="566" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="685" y="612">CLK_EDIT</text>
+   <path d="M682,593 H766 V596 L770,606 L766,616 V619 H682 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="769" cy="606" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="864" y="592">UPC_S1</text>
+   <path d="M863,573 H926 V599 H863 V596 L859,586 L863,576 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="859" cy="586" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M1114,261 A25,25 90 0,0 1114,211" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M1114,211 H1090 V261 H1114" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1004" y="222">UP_H10</text>
+   <path d="M1001,203 H1066 V206 L1070,216 L1066,226 V229 H1001 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1069" cy="216" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="982" y="262">M_ALARM</text>
+   <path d="M979,243 H1066 V246 L1070,256 L1066,266 V269 H979 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1069" cy="256" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1164" y="242">UPA_H10</text>
+   <path d="M1163,223 H1239 V249 H1163 V246 L1159,236 L1163,226 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1159" cy="236" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M1114,331 A25,25 90 0,0 1114,281" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M1114,281 H1090 V331 H1114" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1015" y="292">UP_H1</text>
+   <path d="M1012,273 H1066 V276 L1070,286 L1066,296 V299 H1012 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1069" cy="286" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="982" y="332">M_ALARM</text>
+   <path d="M979,313 H1066 V316 L1070,326 L1066,336 V339 H979 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1069" cy="326" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1164" y="312">UPA_H1</text>
+   <path d="M1163,293 H1228 V319 H1163 V316 L1159,306 L1163,296 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1159" cy="306" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M1114,401 A25,25 90 0,0 1114,351" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M1114,351 H1090 V401 H1114" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1001" y="362">UP_M10</text>
+   <path d="M998,343 H1066 V346 L1070,356 L1066,366 V369 H998 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1069" cy="356" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="982" y="402">M_ALARM</text>
+   <path d="M979,383 H1066 V386 L1070,396 L1066,406 V409 H979 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1069" cy="396" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1164" y="382">UPA_M10</text>
+   <path d="M1163,363 H1242 V389 H1163 V386 L1159,376 L1163,366 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1159" cy="376" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M1114,471 A25,25 90 0,0 1114,421" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M1114,421 H1090 V471 H1114" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1012" y="432">UP_M1</text>
+   <path d="M1009,413 H1066 V416 L1070,426 L1066,436 V439 H1009 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1069" cy="426" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="982" y="472">M_ALARM</text>
+   <path d="M979,453 H1066 V456 L1070,466 L1066,476 V479 H979 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1069" cy="466" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1164" y="452">UPA_M1</text>
+   <path d="M1163,433 H1231 V459 H1163 V456 L1159,446 L1163,436 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1159" cy="446" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M1114,541 A25,25 90 0,0 1114,491" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M1114,491 H1090 V541 H1114" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1006" y="502">UP_S10</text>
+   <path d="M1003,483 H1066 V486 L1070,496 L1066,506 V509 H1003 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1069" cy="496" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="982" y="542">M_ALARM</text>
+   <path d="M979,523 H1066 V526 L1070,536 L1066,546 V549 H979 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1069" cy="536" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1164" y="522">UPA_S10</text>
+   <path d="M1163,503 H1237 V529 H1163 V526 L1159,516 L1163,506 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1159" cy="516" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M1114,611 A25,25 90 0,0 1114,561" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M1114,561 H1090 V611 H1114" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1017" y="572">UP_S1</text>
+   <path d="M1014,553 H1066 V556 L1070,566 L1066,576 V579 H1014 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1069" cy="566" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="982" y="612">M_ALARM</text>
+   <path d="M979,593 H1066 V596 L1070,606 L1066,616 V619 H979 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1069" cy="606" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1164" y="592">UPA_S1</text>
+   <path d="M1163,573 H1226 V599 H1163 V596 L1159,586 L1163,576 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1159" cy="586" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M1414,261 A25,25 90 0,0 1414,211" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M1414,211 H1390 V261 H1414" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1304" y="222">UP_H10</text>
+   <path d="M1301,203 H1366 V206 L1370,216 L1366,226 V229 H1301 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1369" cy="216" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1294" y="262">CD_EDIT</text>
+   <path d="M1291,243 H1366 V246 L1370,256 L1366,266 V269 H1291 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1369" cy="256" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1464" y="242">UPT_H10</text>
+   <path d="M1463,223 H1538 V249 H1463 V246 L1459,236 L1463,226 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1459" cy="236" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M1414,331 A25,25 90 0,0 1414,281" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M1414,281 H1390 V331 H1414" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1315" y="292">UP_H1</text>
+   <path d="M1312,273 H1366 V276 L1370,286 L1366,296 V299 H1312 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1369" cy="286" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1294" y="332">CD_EDIT</text>
+   <path d="M1291,313 H1366 V316 L1370,326 L1366,336 V339 H1291 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1369" cy="326" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1464" y="312">UPT_H1</text>
+   <path d="M1463,293 H1527 V319 H1463 V316 L1459,306 L1463,296 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1459" cy="306" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M1414,401 A25,25 90 0,0 1414,351" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M1414,351 H1390 V401 H1414" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1301" y="362">UP_M10</text>
+   <path d="M1298,343 H1366 V346 L1370,356 L1366,366 V369 H1298 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1369" cy="356" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1294" y="402">CD_EDIT</text>
+   <path d="M1291,383 H1366 V386 L1370,396 L1366,406 V409 H1291 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1369" cy="396" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1464" y="382">UPT_M10</text>
+   <path d="M1463,363 H1541 V389 H1463 V386 L1459,376 L1463,366 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1459" cy="376" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M1414,471 A25,25 90 0,0 1414,421" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M1414,421 H1390 V471 H1414" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1312" y="432">UP_M1</text>
+   <path d="M1309,413 H1366 V416 L1370,426 L1366,436 V439 H1309 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1369" cy="426" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1294" y="472">CD_EDIT</text>
+   <path d="M1291,453 H1366 V456 L1370,466 L1366,476 V479 H1291 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1369" cy="466" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1464" y="452">UPT_M1</text>
+   <path d="M1463,433 H1530 V459 H1463 V456 L1459,446 L1463,436 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1459" cy="446" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M1414,541 A25,25 90 0,0 1414,491" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M1414,491 H1390 V541 H1414" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1306" y="502">UP_S10</text>
+   <path d="M1303,483 H1366 V486 L1370,496 L1366,506 V509 H1303 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1369" cy="496" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1294" y="542">CD_EDIT</text>
+   <path d="M1291,523 H1366 V526 L1370,536 L1366,546 V549 H1291 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1369" cy="536" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1464" y="522">UPT_S10</text>
+   <path d="M1463,503 H1536 V529 H1463 V526 L1459,516 L1463,506 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1459" cy="516" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M1414,611 A25,25 90 0,0 1414,561" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M1414,561 H1390 V611 H1414" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1317" y="572">UP_S1</text>
+   <path d="M1314,553 H1366 V556 L1370,566 L1366,576 V579 H1314 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1369" cy="566" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1294" y="612">CD_EDIT</text>
+   <path d="M1291,593 H1366 V596 L1370,606 L1366,616 V619 H1291 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1369" cy="606" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1464" y="592">UPT_S1</text>
+   <path d="M1463,573 H1525 V599 H1463 V596 L1459,586 L1463,576 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1459" cy="586" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+</svg>

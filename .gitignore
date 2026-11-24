@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 tests/results/*.log
 tests/cal.circ
+docs/pdf_assets/crops/

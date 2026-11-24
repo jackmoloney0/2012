@@ -14,6 +14,7 @@ UPKEYS = ['H10', 'H1', 'M10', 'M1', 'S10', 'S1']
 
 def pins(c, ins, outs, x_out=1900, y0=100, pitch=40):
     """ins/outs = list of (label, width).  Pin order on the box = list order."""
+    c.step('PINS')
     for i, (l, w) in enumerate(ins):
         c.pin_in(l, 120, y0 + pitch * i, w)
     for i, (l, w) in enumerate(outs):
@@ -48,6 +49,7 @@ def timebase(cl):
            ['MOD32 counts every clock.  Q3 toggles at 2 Hz, Q2 at 4 Hz.  Q1*Q0 is a one-cycle pulse 8 times a second.',
             'Set Logisim to Simulate > Auto-Tick Frequency = 64 Hz  ->  the Clock component runs at 32 Hz.'])
     pins(c, [('CLK', 1), ('RST', 1)], [('BLINK_2HZ', 1), ('BLINK_4HZ', 1), ('CE_8HZ', 1)], 1300)
+    c.step('FREE-RUNNING PRESCALER + FLASH / REPEAT SIGNALS')
     c.const(300, 300, 1, 1, 'ONE')
     c.const(300, 340, 0, 1, 'ZERO')
     c.sub(cl['MOD32_Prescaler'], 700, 300, {'CLK': 'CLK', 'EN': 'ONE', 'RST': 'RST', 'CLR': 'ZERO',
@@ -78,6 +80,7 @@ def input_conditioner(cl):
             ('S_24H', 1), ('S_SET', 1), ('S_ARM', 1)]
     pins(c, ins, outs, 2300)
     # one KEY_SYNC per button / switch, in a column
+    c.step('KEY_SYNC COLUMN (one per button and switch)')
     for i, k in enumerate(KEYS + SWITCHES):
         name = k[2:] if k.startswith('K_') else k[3:]
         y = 180 + 140 * i
@@ -101,6 +104,7 @@ def input_conditioner(cl):
                                                 'CLR': 'NONE_HELD', 'Q': 'HQ', 'CO': None}, 'HOLD_TIMER')
     bits_split(c, 1620, y + 200, 'HQ', 5, [None, None, 'HQ2', None, None])
     c.text(1350, y + 300, 'HQ2 = 1 after 4 x 1/8 s = 0.5 s held  ->  REPEAT on every CE_8HZ', 12)
+    c.step('REPEAT GATES (one pair per +1 key)')
     y = place(c, 1250, y + 330, [('AND', ['HQ2', 'CE_8HZ'], 'RPT')])
     for k in UPKEYS:
         y = place(c, 1250, y, [('AND', ['HELD_' + k, 'RPT'], 'RPT_' + k),
@@ -147,6 +151,7 @@ def key_router():
     outs = [('UPC_' + k, 1) for k in UPKEYS] + [('UPA_' + k, 1) for k in UPKEYS] + \
            [('UPT_' + k, 1) for k in UPKEYS] + [('COPY_A', 1), ('ERR_KEY', 1)]
     pins(c, ins, outs, 1700)
+    c.step('EDIT PERMISSION + REFUSED-KEY DETECTION')
     place(c, 450, 200, [('AND', ['M_CLOCK', 'S_SET'], 'CLK_EDIT'),
                         ('AND', ['M_CD', 'CD_IDLE'], 'CD_EDIT'),
                         ('OR', ['CLK_EDIT', 'M_ALARM', 'CD_EDIT'], 'EDIT_OK'),
@@ -159,6 +164,7 @@ def key_router():
                         ('AND', ['P_COPY', 'M_ALARM'], 'COPY_A'),
                         ('AND', ['P_COPY', 'nM_ALARM'], 'ERR_COPY'),
                         ('OR', ['ERR_UP', 'ERR_COPY'], 'ERR_KEY')])
+    c.step('ROUTING GATES (UPC_ clock, UPA_ alarm, UPT_ timer)')
     for j, (dst, en) in enumerate([('UPC_', 'CLK_EDIT'), ('UPA_', 'M_ALARM'), ('UPT_', 'CD_EDIT')]):
         place(c, 850 + 300 * j, 200, [('AND', ['UP_' + k, en], dst + k) for k in UPKEYS])
     return c
@@ -170,6 +176,7 @@ def error_light(cl):
     header(c, 600, 'ERROR_LIGHT  (#24)  -  lights for 1 second when a key press is refused',
            ['ERR_LED is set by any error event and restarts a 1-second MOD32 timer; the timer carry clears it.'])
     pins(c, [('CLK', 1), ('RST', 1), ('ERR_KEY', 1), ('ERR_CD', 1)], [('ERR_LED', 1)], 1300)
+    c.step('ERROR LATCH + 1-SECOND TIMER')
     place(c, 450, 200, [('OR', ['ERR_KEY', 'ERR_CD'], 'ERR_EV'),
                         ('NOT', 'ERR_CO', 'nERR_CO'),
                         ('AND', ['ERR_LED', 'nERR_CO'], 'ERR_KEEP'),
@@ -214,6 +221,7 @@ def clock_engine(cl):
             'Hour rules: units wrap 3->0 when tens=2; tens 1->2 with units>=4 clears units.  So 24..29 can never appear.'])
     pins(c, [('CLK', 1), ('RST', 1), ('SET', 1)] + [('UPC_' + k, 1) for k in UPKEYS],
          [('TIME', 24), ('TICK', 1), ('HEART', 1)], 3000)
+    c.step('CONSTANTS')
     c.const(300, 560, 1, 1, 'ONE')
     c.const(300, 600, 0, 1, 'ZERO')
     c.const(300, 640, 0, 4, 'ZERO4')
@@ -221,6 +229,7 @@ def clock_engine(cl):
     c.sub(cl['MOD32_Prescaler'], 700, 700, {'CLK': 'CLK', 'EN': 'ONE', 'RST': 'RST', 'CLR': 'SET',
                                             'Q': 'PQ', 'CO': 'TICK'}, 'CLOCK_PRESCALER')
     bits_split(c, 820, 860, 'PQ', 5, [None, None, None, None, 'PQ4'])
+    c.step('HEARTBEAT (#23)')
     c.text(760, 1030, 'HEARTBEAT (#23): colon on for the first half of each second', 11)
     place(c, 760, 1050, [('NOT', 'PQ4', 'HEART')])
     c.text(1100, 180, 'ENABLE CHAIN  (Lab 4: CO of one digit = EN of the next; blocked while SET)', 12, bold=True)
@@ -257,6 +266,7 @@ def alarm_engine(cl):
     ins = [('CLK', 1), ('RST', 1), ('TIME', 24), ('TICK', 1), ('SET', 1), ('ARM', 1), ('DISMISS', 1),
            ('COPY_A', 1)] + [('UPA_' + k, 1) for k in UPKEYS]
     pins(c, ins, [('ALM', 24), ('RINGING', 1), ('MISSED', 1)], 3000)
+    c.step('CONSTANT + TIME BUS SPLIT')
     c.const(300, 720, 0, 4, 'ZERO4')
     digits_split(c, 300, 850, 'TIME', ['T_SU', 'T_ST', 'T_MU', 'T_MT', 'T_HU', 'T_HT'])
     c.text(800, 180, 'HOUR RULES (same as the clock)', 12, bold=True)
@@ -311,6 +321,7 @@ def stopwatch_engine(cl):
             'carries on underneath.  Range 00:00:00.0 - 99:59:59.9.'])
     pins(c, [('CLK', 1), ('RST', 1), ('SS', 1), ('SPLIT', 1), ('RESET', 1)],
          [('SW', 24), ('TENTHS', 4), ('LIVE', 24), ('RUN', 1), ('HOLD', 1)], 3000)
+    c.step('CONSTANT')
     c.const(300, 400, 0, 4, 'ZERO4')
     c.text(500, 480, 'START / STOP', 12, bold=True)
     place(c, 500, 500, [('NOT', 'RESET', 'nRESET'),
@@ -367,6 +378,7 @@ def countdown_engine(cl):
     ins = [('CLK', 1), ('RST', 1), ('SS', 1), ('RESET', 1)] + [('UPT_' + k, 1) for k in UPKEYS]
     outs = [('CD', 24), ('RUN', 1), ('PAUSED', 1), ('DONE', 1), ('IDLE', 1), ('WARN', 1), ('ERR_CD', 1)]
     pins(c, ins, outs, 3100)
+    c.step('CONSTANTS')
     c.const(300, 560, 0, 1, 'ZERO')
     c.const(300, 600, 0, 4, 'ZERO4')
     c.text(2000, 1150, 'PRESET (set with the arrow keys while idle)', 14, bold=True)
@@ -411,9 +423,11 @@ def countdown_engine(cl):
                          ('AND', ['DONE', 'nSS'], 'KEEP_D'),
                          ('OR', ['END', 'KEEP_D'], 'D_A'),
                          ('AND', ['D_A', 'nRESET'], 'DONE_D')])
+    c.step('STATE FLIP-FLOPS (RUN, PAUSED, DONE)')
     c.dff(1650, 220, 'RUN_D', 'RUN')
     c.dff(1650, 360, 'PAUSED_D', 'PAUSED')
     c.dff(1650, 500, 'DONE_D', 'DONE')
+    c.step('STATUS OUTPUTS, COUNT LOADING + COUNTDOWN PRESCALER')
     place(c, 2050, 200, [('AND', ['nRUN', 'nPAUSED', 'nDONE'], 'IDLE'),
                          ('AND', ['START', 'ZERO_CD', 'nZERO_P'], 'RESTART'),
                          ('OR', ['IDLE', 'RESET', 'RESTART'], 'LOADC'),

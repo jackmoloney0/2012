@@ -12,11 +12,12 @@ around in Logisim.
 ## 1. How to open and run it
 
 1. Open `CHRONOS.circ` in **Logisim-Evolution 5.0.0** (the version your Lab 4 file was saved with).
-2. **Simulate ▸ Auto-Tick Frequency ▸ 64 Hz**, then **Simulate ▸ Auto-Tick Enabled** (Ctrl+K).
-   Logisim's Clock spends one tick high and one tick low, so 64 Hz ticks give a 32 Hz clock. The
-   design divides that by 32 to get exact seconds. Logisim does **not** restore the tick rate from
-   the file — it uses whatever you last chose (your Lab 4 session was at 512 Hz, which would run
-   16× too fast).
+2. Check **Simulate ▸ Auto-Tick Frequency** shows **64 Hz**, then **Simulate ▸ Auto-Tick Enabled**
+   (Ctrl+K). Logisim's Clock spends one tick high and one tick low, so 64 Hz ticks give a 32 Hz
+   clock. The design divides that by 32 to get exact seconds. Logisim-Evolution 5.0.0 stores the
+   main circuit's tick rate in the file and selects it again on opening (checked: a copy of your Lab
+   4 file opens at 512 Hz; after choosing 64 Hz and saving, the file holds 64 Hz). `CHRONOS.circ` is
+   saved at 64 Hz. *(An earlier version of this guide wrongly said the rate is not restored.)*
 3. Use the hand (poke) tool to click buttons and toggle the three switches.
 
 ---
@@ -189,7 +190,9 @@ mode on the delivered `CHRONOS.circ` (`python3 tools/run_all_tests.py`).
 | 9 blocks (stopwatch, countdown and input conditioner compared against a Python model on every row) | 17,595 | 0 |
 | 12-hour converter (all 24 hours), flasher, display controller | 118 | 0 |
 | Whole system: your demo sequence (163 s) + concurrency matrix (125 s), every output compared with a reference model on every row | 18,696 | 0 |
-| **Total** | **37,159** | **0** |
+| Operating procedures from the user manual (SET + RESET ALL, seconds keys) | 1,003 | 0 |
+| The manual-check tables of the PDF build guides | 1,244 | 0 |
+| **Total** | **39,406** | **0** |
 
 The concurrency matrix covers:
 - stopwatch + countdown + alarm while switching modes every 3 s;

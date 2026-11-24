@@ -66,10 +66,17 @@ class Circuit:
         self.in_pins = []    # (y, x, label, width)
         self.out_pins = []
         self.links = []      # (label, comp, port) for lint()
+        self.cur_step = None  # build-guide step tag (documentation only, never written to the file)
+        self.auto_steps = True  # a bold caption (size < 16) starts a new step
+
+    def step(self, title):
+        """Start a new build-guide step.  Python-side metadata only: the .circ XML is unchanged."""
+        self.cur_step = title
 
     # ------------------------------------------------------------------ basics
     def add(self, lib, name, x, y, attrs=None, ports=()):
         c = Comp(self, lib, name, x, y, attrs or {}, ports)
+        c.step = self.cur_step
         self.comps.append(c)
         return c
 
@@ -148,6 +155,8 @@ class Circuit:
                 self.links.append((lbl, comp, ports[i]))
 
     def text(self, x, y, txt, size=12, bold=False, color=None, halign='center'):
+        if bold and size < 16 and self.auto_steps:
+            self.cur_step = txt
         font = 'SansSerif %s%d' % ('bold ' if bold else 'plain ', size)
         attrs = {'text': txt, 'font': font}
         if color:

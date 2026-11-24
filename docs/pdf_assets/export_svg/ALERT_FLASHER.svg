@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="342" version="1.1" viewBox="0 0 1010 342" width="1010">
+   <path d="M118,101 H148" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M118,141 H148" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M118,181 H148" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M118,221 H148" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M428,216 H448" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M428,256 H448" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M428,286 H448" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M428,326 H448" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M498,236 H518" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M498,306 H518" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M868,101 H898" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M868,141 H898" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="272" y="21">ALERT_FLASHER  (#9)  -  each alert flashes at its own rate</text>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="215" y="41">Alarm ringing = 2 Hz.   Countdown done = 4 Hz.   So both can be active at once and still be told apart.</text>
+   <rect fill="none" height="18" stroke="#000000" stroke-linecap="square" stroke-width="2" width="18" x="100" y="93"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="102" y="107">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="27" y="109">RINGING</text>
+   <circle cx="118" cy="101" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="153" y="107">RINGING</text>
+   <path d="M152,88 H225 V114 H152 V111 L148,101 L152,91 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="148" cy="101" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <rect fill="none" height="18" stroke="#000000" stroke-linecap="square" stroke-width="2" width="18" x="100" y="133"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="102" y="147">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="18" y="149">CD_DONE</text>
+   <circle cx="118" cy="141" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="153" y="147">CD_DONE</text>
+   <path d="M152,128 H234 V154 H152 V151 L148,141 L152,131 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="148" cy="141" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <rect fill="none" height="18" stroke="#000000" stroke-linecap="square" stroke-width="2" width="18" x="100" y="173"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="102" y="187">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="6" y="189">BLINK_2HZ</text>
+   <circle cx="118" cy="181" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="153" y="187">BLINK_2HZ</text>
+   <path d="M152,168 H246 V194 H152 V191 L148,181 L152,171 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="148" cy="181" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <rect fill="none" height="18" stroke="#000000" stroke-linecap="square" stroke-width="2" width="18" x="100" y="213"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="102" y="227">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="5" y="229">BLINK_4HZ</text>
+   <circle cx="118" cy="221" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="153" y="227">BLINK_4HZ</text>
+   <path d="M152,208 H247 V234 H152 V231 L148,221 L152,211 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="148" cy="221" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="909" cy="102" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="902" y="107">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="920" y="109">LED_RING</text>
+   <circle cx="898" cy="101" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="784" y="107">LED_RING</text>
+   <path d="M781,88 H865 V91 L869,101 L865,111 V114 H781 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="868" cy="101" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="909" cy="142" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="902" y="147">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="920" y="149">LED_DONE</text>
+   <circle cx="898" cy="141" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="778" y="147">LED_DONE</text>
+   <path d="M775,128 H865 V131 L869,141 L865,151 V154 H775 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="868" cy="141" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M473,261 A25,25 90 0,0 473,211" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M473,211 H449 V261 H473" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="354" y="222">RINGING</text>
+   <path d="M351,203 H425 V206 L429,216 L425,226 V229 H351 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="428" cy="216" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="333" y="262">BLINK_2HZ</text>
+   <path d="M330,243 H425 V246 L429,256 L425,266 V269 H330 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="428" cy="256" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="523" y="242">LED_RING</text>
+   <path d="M522,223 H605 V249 H522 V246 L518,236 L522,226 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="518" cy="236" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M473,331 A25,25 90 0,0 473,281" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M473,281 H449 V331 H473" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="345" y="292">CD_DONE</text>
+   <path d="M342,273 H425 V276 L429,286 L425,296 V299 H342 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="428" cy="286" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="332" y="332">BLINK_4HZ</text>
+   <path d="M329,313 H425 V316 L429,326 L425,336 V339 H329 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="428" cy="326" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="523" y="312">LED_DONE</text>
+   <path d="M522,293 H611 V319 H522 V316 L518,306 L522,296 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="518" cy="306" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+</svg>

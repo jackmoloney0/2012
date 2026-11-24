@@ -1,0 +1,152 @@
+[
+ [
+  "`00_Master_Build_Guide_Index.pdf`",
+  "9",
+  "9",
+  "9",
+  "9",
+  "9",
+  "9",
+  "dependencies are described in text, not drawn"
+ ],
+ [
+  "`01_Project_Preparation.pdf`",
+  "9",
+  "9",
+  "9",
+  "9",
+  "9",
+  "9",
+  "GUI screenshots come from a Linux virtual display, so fonts look slightly different from Windows or macOS"
+ ],
+ [
+  "`02_Counter_Cells.pdf`",
+  "10",
+  "10",
+  "9",
+  "9",
+  "9",
+  "10",
+  "long: the five cells repeat one template in full"
+ ],
+ [
+  "`03_Timebase_and_Inputs.pdf`",
+  "10",
+  "10",
+  "9",
+  "9",
+  "9",
+  "10",
+  "the INPUT_CONDITIONER overview schematic is tall and needs zooming"
+ ],
+ [
+  "`04_Mode_and_Key_Control.pdf`",
+  "10",
+  "10",
+  "9",
+  "9",
+  "9",
+  "10",
+  "the 18 routing gates make a long, repetitive table"
+ ],
+ [
+  "`05_Master_Clock.pdf`",
+  "10",
+  "10",
+  "9",
+  "9",
+  "9",
+  "10",
+  "the full schematic needs zooming even on its landscape page"
+ ],
+ [
+  "`06_Alarm.pdf`",
+  "10",
+  "10",
+  "9",
+  "9",
+  "9",
+  "10",
+  "the trigger and ringing logic is dense; the state diagram is the way in"
+ ],
+ [
+  "`07_Stopwatch.pdf`",
+  "10",
+  "10",
+  "9",
+  "9",
+  "9",
+  "10",
+  "the tenths pattern needs the timing diagram to be understood"
+ ],
+ [
+  "`08_Countdown_Timer.pdf`",
+  "10",
+  "10",
+  "9",
+  "9",
+  "9",
+  "10",
+  "about 30 control gates; the state table is essential reading"
+ ],
+ [
+  "`09_Display_System.pdf`",
+  "10",
+  "10",
+  "9",
+  "9",
+  "9",
+  "10",
+  "the densest circuit, with long tables"
+ ],
+ [
+  "`10_System_Integration.pdf`",
+  "10",
+  "10",
+  "9",
+  "9",
+  "9",
+  "10",
+  "the 56-pin core gives very long tables; main can only be checked in the GUI"
+ ],
+ [
+  "`11_System_Verification.pdf`",
+  "9",
+  "9",
+  "9",
+  "9",
+  "9",
+  "9",
+  "timings were measured in one scripted run on a virtual display"
+ ],
+ [
+  "`Final_System_Architecture.pdf`",
+  "9",
+  "9",
+  "9",
+  "9",
+  "9",
+  "9",
+  "the interface lists are dense"
+ ],
+ [
+  "`Design_Report.pdf`",
+  "9",
+  "9",
+  "9",
+  "9",
+  "9",
+  "9",
+  "architecture alternatives are compared qualitatively, without cost figures"
+ ],
+ [
+  "`User_Manual.pdf`",
+  "9",
+  "9",
+  "9",
+  "9",
+  "9",
+  "9",
+  "screenshots come from a Linux virtual display"
+ ]
+]

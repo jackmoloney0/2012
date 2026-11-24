@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="477" version="1.1" viewBox="0 0 1379 477" width="1379">
+   <path d="M361,216 H381" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M361,256 H381" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M361,336 H381" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M361,376 H381" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M361,406 H381" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M361,446 H381" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M431,236 H451" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M431,356 H451" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M431,426 H451" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M701,261 V281" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M101,101 H131" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M101,141 H131" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M101,181 H131" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M101,221 H131" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M651,211 H680" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M651,251 H671" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M722,211 H751" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M381,291 H401" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M431,291 H451" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M831,381 H861" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M831,401 H861" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M831,421 H861" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M831,441 H861" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1251,101 H1281" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <path d="M1081,401 H1111" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="3"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="304" y="21">ERROR_LIGHT  (#24)  -  lights for 1 second when a key press is refused</text>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="307" y="41">ERR_LED is set by any error event and restarts a 1-second MOD32 timer; the timer carry clears it.</text>
+   <rect fill="none" height="18" stroke="#000000" stroke-linecap="square" stroke-width="2" width="18" x="83" y="93"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="85" y="107">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="46" y="109">CLK</text>
+   <circle cx="101" cy="101" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="136" y="107">CLK</text>
+   <path d="M135,88 H172 V114 H135 V111 L131,101 L135,91 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="131" cy="101" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <rect fill="none" height="18" stroke="#000000" stroke-linecap="square" stroke-width="2" width="18" x="83" y="133"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="85" y="147">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="47" y="149">RST</text>
+   <circle cx="101" cy="141" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="136" y="147">RST</text>
+   <path d="M135,128 H171 V154 H135 V151 L131,141 L135,131 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="131" cy="141" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <rect fill="none" height="18" stroke="#000000" stroke-linecap="square" stroke-width="2" width="18" x="83" y="173"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="85" y="187">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="5" y="189">ERR_KEY</text>
+   <circle cx="101" cy="181" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="136" y="187">ERR_KEY</text>
+   <path d="M135,168 H213 V194 H135 V191 L131,181 L135,171 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="131" cy="181" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <rect fill="none" height="18" stroke="#000000" stroke-linecap="square" stroke-width="2" width="18" x="83" y="213"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="85" y="227">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="15" y="229">ERR_CD</text>
+   <circle cx="101" cy="221" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="136" y="227">ERR_CD</text>
+   <path d="M135,208 H203 V234 H135 V231 L131,221 L135,211 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="131" cy="221" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="1292" cy="102" fill="none" r="9" stroke="#000000" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="1285" y="107">x1</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1303" y="109">ERR_LED</text>
+   <circle cx="1281" cy="101" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1175" y="107">ERR_LED</text>
+   <path d="M1172,88 H1248 V91 L1252,101 L1248,111 V114 H1172 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1251" cy="101" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M431,236 Q411,211 381,211 Q394,236 381,261 Q411,261 431,236 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="282" y="222">ERR_KEY</text>
+   <path d="M279,203 H358 V206 L362,216 L358,226 V229 H279 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="361" cy="216" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="292" y="262">ERR_CD</text>
+   <path d="M289,243 H358 V246 L362,256 L358,266 V269 H289 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="361" cy="256" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="456" y="242">ERR_EV</text>
+   <path d="M455,223 H521 V249 H455 V246 L451,236 L455,226 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="451" cy="236" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M421,291 L402,284 V298 L421,291" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="426" cy="291" fill="none" r="4.5" stroke="#000000" stroke-width="2"/>
+   <circle cx="431" cy="291" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <circle cx="401" cy="291" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="312" y="297">ERR_CO</text>
+   <path d="M309,278 H378 V281 L382,291 L378,301 V304 H309 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="381" cy="291" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="456" y="297">nERR_CO</text>
+   <path d="M455,278 H533 V304 H455 V301 L451,291 L455,281 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="451" cy="291" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M406,381 A25,25 90 0,0 406,331" fill="none" stroke="#000000" stroke-width="2"/>
+   <path d="M406,331 H382 V381 H406" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="285" y="342">ERR_LED</text>
+   <path d="M282,323 H358 V326 L362,336 L358,346 V349 H282 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="361" cy="336" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="282" y="382">nERR_CO</text>
+   <path d="M279,363 H358 V366 L362,376 L358,386 V389 H279 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="361" cy="376" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="456" y="362">ERR_KEEP</text>
+   <path d="M455,343 H541 V369 H455 V366 L451,356 L455,346 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="451" cy="356" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <path d="M431,426 Q411,401 381,401 Q394,426 381,451 Q411,451 431,426 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="294" y="412">ERR_EV</text>
+   <path d="M291,393 H358 V396 L362,406 L358,416 V419 H291 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="361" cy="406" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="274" y="452">ERR_KEEP</text>
+   <path d="M271,433 H358 V436 L362,446 L358,456 V459 H271 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="361" cy="446" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="456" y="432">ERR_D</text>
+   <path d="M455,413 H511 V439 H455 V436 L451,426 L455,416 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="451" cy="426" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <rect fill="none" height="60" stroke="#000000" stroke-linecap="square" stroke-width="2" width="40" x="681" y="201"/>
+   <circle cx="701" cy="261" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#999999" font-family="sans-serif" font-size="12" x="697" y="258">R</text>
+   <circle cx="701" cy="201" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#999999" font-family="sans-serif" font-size="12" x="697" y="216">S</text>
+   <circle cx="671" cy="211" fill="#000000" r="2" stroke="none" stroke-width="3"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="685" y="215">D</text>
+   <path d="M682,247 L689,251 L682,255" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <path d="M671,251 H680" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="671" cy="251" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="12" x="708" y="215">Q</text>
+   <circle cx="731" cy="211" fill="#000000" r="2" stroke="none" stroke-width="3"/>
+   <circle cx="726" cy="251" fill="none" r="5" stroke="#000000" stroke-width="2"/>
+   <circle cx="731" cy="251" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="594" y="217">ERR_D</text>
+   <path d="M591,198 H648 V201 L652,211 L648,221 V224 H591 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="651" cy="211" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="613" y="257">CLK</text>
+   <path d="M610,238 H648 V241 L652,251 L648,261 V264 H610 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="651" cy="251" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="756" y="217">ERR_LED</text>
+   <path d="M755,198 H830 V224 H755 V221 L751,211 L755,201 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="751" cy="211" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="685" y="302">RST</text>
+   <path d="M682,285 H691 L701,281 L711,285 H720 V309 H682 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="701" cy="281" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <rect fill="#000000" height="3" stroke="none" stroke-linecap="square" stroke-width="1" width="10" x="861" y="380"/>
+   <path d="M872,377 L879,381 L872,385" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <text fill="#000000" font-family="Courier 10 Pitch" font-size="12" x="884" y="385">CLK</text>
+   <rect fill="#000000" height="3" stroke="none" stroke-linecap="square" stroke-width="1" width="10" x="861" y="400"/>
+   <text fill="#000000" font-family="Courier 10 Pitch" font-size="12" x="876" y="405">EN</text>
+   <rect fill="#000000" height="3" stroke="none" stroke-linecap="square" stroke-width="1" width="10" x="861" y="420"/>
+   <text fill="#000000" font-family="Courier 10 Pitch" font-size="12" x="876" y="425">RST</text>
+   <rect fill="#000000" height="3" stroke="none" stroke-linecap="square" stroke-width="1" width="10" x="861" y="440"/>
+   <text fill="#000000" font-family="Courier 10 Pitch" font-size="12" x="876" y="445">CLR</text>
+   <rect fill="#000000" height="4" stroke="none" stroke-linecap="square" stroke-width="1" width="10" x="1071" y="379"/>
+   <text fill="#000000" font-family="Courier 10 Pitch" font-size="12" x="1059" y="385">Q</text>
+   <rect fill="#000000" height="3" stroke="none" stroke-linecap="square" stroke-width="1" width="10" x="1071" y="400"/>
+   <text fill="#000000" font-family="Courier 10 Pitch" font-size="12" x="1052" y="405">CO</text>
+   <rect fill="#000000" height="20" stroke="none" stroke-linecap="square" stroke-width="1" width="200" x="871" y="451"/>
+   <rect fill="none" height="100" stroke="#000000" stroke-linecap="square" stroke-width="2" width="200" x="871" y="371"/>
+   <text fill="#FFFFFF" font-family="Courier 10 Pitch" font-size="14" font-weight="bold" x="911" y="465">MOD32_Prescaler</text>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="925" y="368">ERR_TIMER</text>
+   <circle cx="861" cy="381" fill="#000000" r="2" stroke="none" stroke-width="1"/>
+   <circle cx="861" cy="401" fill="#000000" r="2" stroke="none" stroke-width="1"/>
+   <circle cx="861" cy="421" fill="#000000" r="2" stroke="none" stroke-width="1"/>
+   <circle cx="861" cy="441" fill="#000000" r="2" stroke="none" stroke-width="1"/>
+   <circle cx="1081" cy="381" fill="#000000" r="2" stroke="none" stroke-width="1"/>
+   <circle cx="1081" cy="401" fill="#000000" r="2" stroke="none" stroke-width="1"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="793" y="387">CLK</text>
+   <path d="M790,368 H828 V371 L832,381 L828,391 V394 H790 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="831" cy="381" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="755" y="407">ERR_LED</text>
+   <path d="M752,388 H828 V391 L832,401 L828,411 V414 H752 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="831" cy="401" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="794" y="427">RST</text>
+   <path d="M791,408 H828 V411 L832,421 L828,431 V434 H791 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="831" cy="421" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="764" y="447">ERR_EV</text>
+   <path d="M761,428 H828 V431 L832,441 L828,451 V454 H761 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="831" cy="441" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+   <text fill="#000000" font-family="sans-serif" font-size="16" font-weight="bold" x="1116" y="407">ERR_CO</text>
+   <path d="M1115,388 H1183 V414 H1115 V411 L1111,401 L1115,391 Z" fill="none" stroke="#000000" stroke-linecap="square" stroke-width="2"/>
+   <circle cx="1111" cy="401" fill="#000000" r="2" stroke="none" stroke-width="2"/>
+</svg>

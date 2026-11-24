@@ -12,6 +12,7 @@ def hour12():
             'Units select (4-input MUX):  00 = HU unchanged,  01 = HU-2 (13..19 and 22,23),  10 = HU+8 (20,21),  11 = 2 (midnight).',
             'Because there is only ONE clock (24-hour) the format switch can never disturb timekeeping.'])
     pins(c, [('HT', 4), ('HU', 4)], [('T12', 4), ('U12', 4), ('PM', 1)], 1900)
+    c.step('SPLIT THE HOUR DIGITS')
     bits_split(c, 260, 260, 'HT', 4, ['HT_1', 'HT_2', None, None])
     bits_split(c, 260, 420, 'HU', 4, ['U0', 'U1', 'U2', 'U3'])
     c.text(520, 160, 'DECODE THE HOUR', 12, bold=True)
@@ -55,6 +56,7 @@ def alert_flasher():
            ['Alarm ringing = 2 Hz.   Countdown done = 4 Hz.   So both can be active at once and still be told apart.'])
     pins(c, [('RINGING', 1), ('CD_DONE', 1), ('BLINK_2HZ', 1), ('BLINK_4HZ', 1)],
          [('LED_RING', 1), ('LED_DONE', 1)], 900)
+    c.step('FLASH GATES')
     place(c, 500, 200, [('AND', ['RINGING', 'BLINK_2HZ'], 'LED_RING'),
                         ('AND', ['CD_DONE', 'BLINK_4HZ'], 'LED_DONE')])
     return c
