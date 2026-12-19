@@ -84,25 +84,26 @@
       <a name="width" val="2"/>
     </comp>
     <comp lib="6" loc="(1010,30)" name="Button"/>
-    <comp lib="6" loc="(1160,100)" name="Button"/>
     <comp lib="6" loc="(1030,120)" name="7-Segment Display"/>
     <comp lib="6" loc="(1060,30)" name="Button"/>
     <comp lib="6" loc="(1090,120)" name="7-Segment Display"/>
+    <comp lib="6" loc="(1100,340)" name="LED">
+      <a name="facing" val="east"/>
+    </comp>
     <comp lib="6" loc="(1120,80)" name="Button"/>
-    <comp lib="6" loc="(760,120)" name="7-Segment Display"/>
+    <comp lib="6" loc="(1160,100)" name="Button"/>
     <comp lib="6" loc="(1160,40)" name="Button"/>
+    <comp lib="6" loc="(1160,70)" name="Button"/>
+    <comp lib="6" loc="(760,120)" name="7-Segment Display"/>
     <comp lib="6" loc="(810,120)" name="7-Segment Display"/>
     <comp lib="6" loc="(810,30)" name="Button"/>
     <comp lib="6" loc="(870,120)" name="7-Segment Display"/>
-    <comp lib="6" loc="(1160,70)" name="Button"/>
-    <comp lib="6" loc="(920,120)" name="7-Segment Display"/>
     <comp lib="6" loc="(900,30)" name="Button"/>
+    <comp lib="6" loc="(920,120)" name="7-Segment Display"/>
     <comp lib="6" loc="(950,30)" name="Button"/>
     <comp lib="6" loc="(980,120)" name="7-Segment Display"/>
-    <comp loc="(740,450)" name="Board"/>
-    <comp lib="11" loc="(1120,340)" name="Buzzer"/>
-    <comp lib="6" loc="(1100,340)" name="LED">
-      <a name="facing" val="east"/>
+    <comp loc="(740,450)" name="Board">
+      <a name="label" val="Flash_1"/>
     </comp>
     <wire from="(1100,340)" to="(1120,340)"/>
   </circuit>
@@ -198,7 +199,7 @@
       <circ-port dir="out" pin="300,930" x="270" y="420"/>
       <circ-port dir="out" pin="320,420" x="270" y="130"/>
       <circ-port dir="out" pin="700,1150" x="270" y="500"/>
-      <circ-port dir="out" pin="870,900" x="270" y="390"/>
+      <circ-port dir="out" pin="870,900" x="810" y="230"/>
     </appear>
     <comp lib="0" loc="(1080,1420)" name="Pin">
       <a name="appearance" val="classic"/>
