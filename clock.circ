@@ -5,9 +5,9 @@
   <lib desc="#Wiring" name="0">
     <tool name="Splitter">
       <a name="appear" val="right"/>
-      <a name="facing" val="west"/>
+      <a name="facing" val="south"/>
       <a name="fanout" val="4"/>
-      <a name="spacing" val="2"/>
+      <a name="incoming" val="1"/>
     </tool>
     <tool name="Pin">
       <a name="appearance" val="classic"/>
@@ -23,7 +23,7 @@
       <a name="facing" val="north"/>
     </tool>
     <tool name="Constant">
-      <a name="facing" val="north"/>
+      <a name="width" val="7"/>
     </tool>
   </lib>
   <lib desc="#Gates" name="1"/>
@@ -76,122 +76,6 @@
     <a name="appearance" val="logisim_evolution"/>
     <a name="circuit" val="main"/>
     <a name="simulationFrequency" val="2.0"/>
-    <comp lib="11" loc="(400,250)" name="Slider">
-      <a name="width" val="2"/>
-    </comp>
-    <comp lib="6" loc="(100,130)" name="7-Segment Display">
-      <a name="decimalPoint" val="false"/>
-    </comp>
-    <comp lib="6" loc="(140,110)" name="Button">
-      <a name="facing" val="south"/>
-      <a name="label" val="H"/>
-      <a name="labelvisible" val="false"/>
-    </comp>
-    <comp lib="6" loc="(140,130)" name="7-Segment Display">
-      <a name="decimalPoint" val="false"/>
-    </comp>
-    <comp lib="6" loc="(140,370)" name="Button">
-      <a name="facing" val="south"/>
-      <a name="label" val="Start"/>
-      <a name="labelvisible" val="false"/>
-    </comp>
-    <comp lib="6" loc="(160,280)" name="LED">
-      <a name="facing" val="north"/>
-      <a name="label" val="CLED"/>
-      <a name="labelvisible" val="false"/>
-    </comp>
-    <comp lib="6" loc="(200,130)" name="7-Segment Display">
-      <a name="decimalPoint" val="false"/>
-    </comp>
-    <comp lib="6" loc="(220,110)" name="Button">
-      <a name="facing" val="south"/>
-      <a name="label" val="M10"/>
-      <a name="labelvisible" val="false"/>
-    </comp>
-    <comp lib="6" loc="(230,280)" name="LED">
-      <a name="facing" val="north"/>
-      <a name="label" val="ALED"/>
-      <a name="labelvisible" val="false"/>
-    </comp>
-    <comp lib="6" loc="(240,130)" name="7-Segment Display">
-      <a name="decimalPoint" val="false"/>
-    </comp>
-    <comp lib="6" loc="(260,110)" name="Button">
-      <a name="facing" val="south"/>
-      <a name="label" val="M1"/>
-      <a name="labelvisible" val="false"/>
-    </comp>
-    <comp lib="6" loc="(270,370)" name="Button">
-      <a name="facing" val="south"/>
-      <a name="label" val="Reset"/>
-      <a name="labelvisible" val="false"/>
-    </comp>
-    <comp lib="6" loc="(290,280)" name="LED">
-      <a name="facing" val="north"/>
-      <a name="label" val="ULED"/>
-      <a name="labelvisible" val="false"/>
-    </comp>
-    <comp lib="6" loc="(300,130)" name="7-Segment Display">
-      <a name="decimalPoint" val="false"/>
-    </comp>
-    <comp lib="6" loc="(320,110)" name="Button">
-      <a name="facing" val="south"/>
-      <a name="label" val="S10"/>
-      <a name="labelvisible" val="false"/>
-    </comp>
-    <comp lib="6" loc="(340,130)" name="7-Segment Display">
-      <a name="decimalPoint" val="false"/>
-    </comp>
-    <comp lib="6" loc="(360,110)" name="Button">
-      <a name="facing" val="south"/>
-      <a name="label" val="S1"/>
-      <a name="labelvisible" val="false"/>
-    </comp>
-    <comp lib="6" loc="(360,280)" name="LED">
-      <a name="facing" val="north"/>
-      <a name="label" val="DLED"/>
-      <a name="labelvisible" val="false"/>
-    </comp>
-    <comp lib="6" loc="(400,370)" name="Button">
-      <a name="facing" val="south"/>
-      <a name="label" val="Silence"/>
-      <a name="labelvisible" val="false"/>
-    </comp>
-    <comp lib="6" loc="(410,130)" name="7-Segment Display">
-      <a name="decimalPoint" val="false"/>
-    </comp>
-    <comp lib="6" loc="(430,110)" name="Button">
-      <a name="facing" val="south"/>
-      <a name="label" val="Format"/>
-      <a name="labelvisible" val="false"/>
-    </comp>
-    <comp lib="6" loc="(510,100)" name="LED">
-      <a name="facing" val="east"/>
-      <a name="color" val="#00ff00"/>
-      <a name="label" val="RunLED"/>
-      <a name="labelvisible" val="false"/>
-    </comp>
-    <comp lib="6" loc="(510,160)" name="LED">
-      <a name="facing" val="east"/>
-      <a name="label" val="ArmedLED"/>
-      <a name="labelvisible" val="false"/>
-    </comp>
-    <comp lib="6" loc="(510,220)" name="LED">
-      <a name="facing" val="east"/>
-      <a name="label" val="UpLED"/>
-      <a name="labelvisible" val="false"/>
-    </comp>
-    <comp lib="6" loc="(510,280)" name="LED">
-      <a name="facing" val="east"/>
-      <a name="label" val="DownLED"/>
-      <a name="labelvisible" val="false"/>
-    </comp>
-    <comp lib="6" loc="(510,340)" name="LED">
-      <a name="facing" val="east"/>
-      <a name="label" val="FlashLED"/>
-      <a name="labelvisible" val="false"/>
-    </comp>
-    <comp loc="(600,50)" name="Board"/>
   </circuit>
   <circuit name="Board">
     <a name="appearance" val="custom"/>
@@ -199,36 +83,36 @@
     <a name="simulationFrequency" val="2.0"/>
     <appear>
       <rect fill="none" height="370" stroke="#000000" stroke-width="2" width="540" x="50" y="40"/>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="14" font-weight="bold" text-anchor="start" x="60" y="60">Digital Clock</text>
-      <rect fill="none" height="80" stroke="#000000" stroke-width="1" width="390" x="80" y="120"/>
-      <rect fill="#000000" height="4" stroke="none" stroke-width="1" width="4" x="184" y="146"/>
-      <rect fill="#000000" height="4" stroke="none" stroke-width="1" width="4" x="184" y="170"/>
-      <rect fill="#000000" height="4" stroke="none" stroke-width="1" width="4" x="284" y="146"/>
-      <rect fill="#000000" height="4" stroke="none" stroke-width="1" width="4" x="284" y="170"/>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="middle" x="140" y="85">H</text>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="middle" x="220" y="85">M10</text>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="middle" x="260" y="85">M1</text>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="middle" x="320" y="85">S10</text>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="middle" x="360" y="85">S1</text>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="middle" x="430" y="85">12/24</text>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="middle" x="135" y="215">Hours</text>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="middle" x="235" y="215">Minutes</text>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="middle" x="335" y="215">Seconds</text>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="middle" x="425" y="215">AM/PM</text>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="end" x="115" y="255">Mode</text>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="middle" x="160" y="320">Clock</text>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="middle" x="230" y="320">Alarm</text>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="middle" x="290" y="320">Stopwatch</text>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="middle" x="360" y="320">Timer</text>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="middle" x="140" y="400">Start/Stop</text>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="middle" x="270" y="400">Reset</text>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="middle" x="400" y="400">Silence</text>
-      <rect fill="#000000" height="330" stroke="none" stroke-width="1" width="1" x="480" y="60"/>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="start" x="525" y="105">Run</text>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="start" x="525" y="165">Armed</text>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="start" x="525" y="225">Watch</text>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="start" x="525" y="285">Timer</text>
-      <text dominant-baseline="alphabetic" fill="#000000" font-family="SansSerif" font-size="12" text-anchor="start" x="525" y="345">Alarm!</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="14" font-weight="bold" text-anchor="start" x="60" y="60">Digital Clock</text>
+      <rect fill="none" height="80" stroke="#000000" width="390" x="80" y="120"/>
+      <rect height="4" stroke="none" width="4" x="184" y="146"/>
+      <rect height="4" stroke="none" width="4" x="184" y="170"/>
+      <rect height="4" stroke="none" width="4" x="284" y="146"/>
+      <rect height="4" stroke="none" width="4" x="284" y="170"/>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="middle" x="140" y="85">H</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="middle" x="220" y="85">M10</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="middle" x="260" y="85">M1</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="middle" x="320" y="85">S10</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="middle" x="360" y="85">S1</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="middle" x="430" y="85">12/24</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="middle" x="135" y="215">Hours</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="middle" x="235" y="215">Minutes</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="middle" x="335" y="215">Seconds</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="middle" x="425" y="215">AM/PM</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="end" x="115" y="255">Mode</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="middle" x="160" y="320">Clock</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="middle" x="230" y="320">Alarm</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="middle" x="290" y="320">Stopwatch</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="middle" x="360" y="320">Timer</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="middle" x="140" y="400">Start/Stop</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="middle" x="270" y="400">Reset</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="middle" x="400" y="400">Silence</text>
+      <rect height="330" stroke="none" width="1" x="480" y="60"/>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="start" x="525" y="105">Run</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="start" x="525" y="165">Armed</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="start" x="525" y="225">Watch</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="start" x="525" y="285">Timer</text>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" text-anchor="start" x="525" y="345">Alarm!</text>
       <circ-anchor facing="east" x="600" y="50"/>
       <circ-port dir="in" pin="1570,540" x="430" y="110"/>
       <circ-port dir="in" pin="350,180" x="270" y="370"/>
@@ -971,7 +855,7 @@
     </comp>
     <comp lib="0" loc="(820,820)" name="Pin">
       <a name="appearance" val="classic"/>
-      <a name="label" val="Silence"/>
+      <a name="label" val="AlarmStop"/>
     </comp>
     <comp lib="0" loc="(870,900)" name="Pin">
       <a name="appearance" val="classic"/>
@@ -1020,33 +904,96 @@
       <a name="appearance" val="logisim_evolution"/>
       <a name="trigger" val="falling"/>
     </comp>
-    <comp lib="9" loc="(177,332)" name="Text">
+    <comp lib="9" loc="(1075,944)" name="Text">
+      <a name="text" val="Stored Alarm Time"/>
+    </comp>
+    <comp lib="9" loc="(1180,672)" name="Text">
+      <a name="font" val="SansSerif bold 20"/>
+      <a name="text" val="Current Time"/>
+    </comp>
+    <comp lib="9" loc="(1213,1150)" name="Text">
+      <a name="font" val="SansSerif bold 20"/>
+      <a name="text" val="Minutes"/>
+    </comp>
+    <comp lib="9" loc="(1235,1465)" name="Text">
+      <a name="font" val="SansSerif bold 20"/>
+      <a name="text" val="Time Remaining"/>
+    </comp>
+    <comp lib="9" loc="(1574,669)" name="Text">
+      <a name="font" val="SansSerif bold 20"/>
+      <a name="text" val="Trigger"/>
+    </comp>
+    <comp lib="9" loc="(1588,581)" name="Text">
+      <a name="font" val="SansSerif bold 20"/>
+      <a name="text" val="12/24 Format"/>
+    </comp>
+    <comp lib="9" loc="(175,330)" name="Text">
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Mode Selection"/>
     </comp>
-    <comp lib="9" loc="(194,1615)" name="Text">
+    <comp lib="9" loc="(190,1615)" name="Text">
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Countdown"/>
     </comp>
-    <comp lib="9" loc="(199,1173)" name="Text">
+    <comp lib="9" loc="(195,1170)" name="Text">
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Stopwatch"/>
     </comp>
-    <comp lib="9" loc="(201,921)" name="Text">
+    <comp lib="9" loc="(200,920)" name="Text">
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Alarm"/>
     </comp>
-    <comp lib="9" loc="(223,442)" name="Text">
+    <comp lib="9" loc="(2050,583)" name="Text">
+      <a name="font" val="SansSerif bold 20"/>
+      <a name="text" val="AM/PM"/>
+    </comp>
+    <comp lib="9" loc="(2084,411)" name="Text">
+      <a name="font" val="SansSerif bold 20"/>
+      <a name="text" val="Hour Converter"/>
+    </comp>
+    <comp lib="9" loc="(220,440)" name="Text">
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Clock"/>
     </comp>
-    <comp lib="9" loc="(517,129)" name="Text">
+    <comp lib="9" loc="(2702,271)" name="Text">
+      <a name="font" val="SansSerif bold 20"/>
+      <a name="text" val="Hours (tens)"/>
+    </comp>
+    <comp lib="9" loc="(2709,921)" name="Text">
+      <a name="font" val="SansSerif bold 20"/>
+      <a name="text" val="Minutes (units)"/>
+    </comp>
+    <comp lib="9" loc="(2710,1145)" name="Text">
+      <a name="font" val="SansSerif bold 20"/>
+      <a name="text" val="Seconds (tens)"/>
+    </comp>
+    <comp lib="9" loc="(2714,1366)" name="Text">
+      <a name="font" val="SansSerif bold 20"/>
+      <a name="text" val="Seconds (units)"/>
+    </comp>
+    <comp lib="9" loc="(2715,485)" name="Text">
+      <a name="font" val="SansSerif bold 20"/>
+      <a name="text" val="Hours (units)"/>
+    </comp>
+    <comp lib="9" loc="(2722,691)" name="Text">
+      <a name="font" val="SansSerif bold 20"/>
+      <a name="text" val="Minutes (tens)"/>
+    </comp>
+    <comp lib="9" loc="(515,125)" name="Text">
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Buttons"/>
     </comp>
-    <comp lib="9" loc="(681,165)" name="Text">
+    <comp lib="9" loc="(680,165)" name="Text">
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Clock"/>
+    </comp>
+    <comp lib="9" loc="(857,93)" name="Text">
+      <a name="font" val="SansSerif bold 20"/>
+      <a name="text" val="Clock/Alarm Selected"/>
+    </comp>
+    <comp lib="9" loc="(881,1148)" name="Text">
+      <a name="font" val="SansSerif bold 20"/>
+      <a name="text" val="Seconds"/>
     </comp>
     <comp loc="(1000,1180)" name="MOD60_Counter"/>
     <comp loc="(1000,1420)" name="Countdown"/>
