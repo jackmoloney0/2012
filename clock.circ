@@ -73,14 +73,148 @@
     <tool name="Register"/>
   </toolbar>
   <circuit name="main">
-    <a name="appearance" val="logisim_evolution"/>
+    <a name="appearance" val="custom"/>
     <a name="circuit" val="main"/>
     <a name="simulationFrequency" val="2.0"/>
+    <appear>
+      <rect fill="none" height="258" stroke="#000000" width="246" x="120" y="123"/>
+      <circ-anchor facing="east" x="60" y="70"/>
+    </appear>
+    <comp lib="6" loc="(1010,30)" name="Button"/>
+    <comp lib="6" loc="(1020,320)" name="Button"/>
+    <comp lib="6" loc="(1030,120)" name="7-Segment Display"/>
+    <comp lib="6" loc="(1060,30)" name="Button"/>
+    <comp lib="6" loc="(1090,120)" name="7-Segment Display"/>
+    <comp lib="6" loc="(760,120)" name="7-Segment Display"/>
+    <comp lib="6" loc="(770,320)" name="Button"/>
+    <comp lib="6" loc="(810,120)" name="7-Segment Display"/>
+    <comp lib="6" loc="(830,30)" name="Button"/>
+    <comp lib="6" loc="(870,120)" name="7-Segment Display"/>
+    <comp lib="0" loc="(940,290)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="width" val="2"/>
+    </comp>
+    <comp lib="6" loc="(910,320)" name="Button"/>
+    <comp lib="6" loc="(920,120)" name="7-Segment Display"/>
+    <comp lib="6" loc="(920,30)" name="Button"/>
+    <comp lib="6" loc="(960,30)" name="Button"/>
+    <comp lib="6" loc="(980,120)" name="7-Segment Display"/>
+    <comp loc="(740,450)" name="Board"/>
+    <comp lib="6" loc="(1120,80)" name="Button"/>
+    <comp lib="6" loc="(1140,140)" name="LED">
+      <a name="label" val="Run"/>
+      <a name="labelfont" val="SansSerif plain 12"/>
+    </comp>
+    <comp lib="6" loc="(1140,180)" name="LED">
+      <a name="label" val="Armed"/>
+      <a name="labelfont" val="SansSerif plain 12"/>
+    </comp>
+    <comp lib="6" loc="(1140,220)" name="LED">
+      <a name="label" val="Watch"/>
+      <a name="labelfont" val="SansSerif plain 12"/>
+    </comp>
+    <comp lib="6" loc="(1140,260)" name="LED">
+      <a name="label" val="Timer"/>
+      <a name="labelfont" val="SansSerif plain 12"/>
+    </comp>
+    <comp lib="6" loc="(1140,300)" name="LED">
+      <a name="label" val="Alarm"/>
+      <a name="labelfont" val="SansSerif plain 12"/>
+    </comp>
+    <wire from="(770,320)" to="(790,320)"/>
+    <wire from="(910,320)" to="(930,320)"/>
+    <wire from="(1020,320)" to="(1040,320)"/>
   </circuit>
   <circuit name="Board">
-    <a name="appearance" val="logisim_evolution"/>
+    <a name="appearance" val="custom"/>
     <a name="circuit" val="Board"/>
     <a name="simulationFrequency" val="2.0"/>
+    <appear>
+      <rect fill="none" height="590" stroke="#000000" width="220" x="50" y="50"/>
+      <rect fill="none" height="232" rx="10" ry="10" stroke="#000000" width="357" x="439" y="88"/>
+      <rect fill="none" height="363" stroke="#000000" width="479" x="408" y="67"/>
+      <ellipse cx="413" cy="447" fill="none" rx="7" ry="16" stroke="#000000"/>
+      <ellipse cx="884" cy="447" fill="none" rx="7" ry="16" stroke="#000000"/>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="480" y="387">Start</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="623" y="390">Reset</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="728" y="385">Mute</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="650" y="346">Slider</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="809" y="154">12/24</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="519" y="61">+1</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="611" y="60">+10</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="650" y="62">+1</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="695" y="60">+10</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="746" y="62">+1</text>
+      <circ-anchor facing="east" x="430" y="500"/>
+      <circ-port dir="in" pin="1570,540" x="810" y="130"/>
+      <circ-port dir="in" pin="350,180" x="620" y="370"/>
+      <circ-port dir="in" pin="410,180" x="480" y="370"/>
+      <circ-port dir="in" pin="450,180" x="520" y="80"/>
+      <circ-port dir="in" pin="480,180" x="610" y="80"/>
+      <circ-port dir="in" pin="510,180" x="650" y="80"/>
+      <circ-port dir="in" pin="540,180" x="700" y="80"/>
+      <circ-port dir="in" pin="570,180" x="750" y="80"/>
+      <circ-port dir="in" pin="80,40" x="630" y="340"/>
+      <circ-port dir="in" pin="820,820" x="730" y="370"/>
+      <circ-port dir="out" pin="1080,1420" x="830" y="310"/>
+      <circ-port dir="out" pin="1520,430" x="830" y="190"/>
+      <circ-port dir="out" pin="1730,700" x="830" y="350"/>
+      <circ-port dir="out" pin="2180,520" x="780" y="170"/>
+      <circ-port dir="out" pin="2180,540" x="790" y="170"/>
+      <circ-port dir="out" pin="2180,560" x="800" y="170"/>
+      <circ-port dir="out" pin="2180,580" x="810" y="170"/>
+      <circ-port dir="out" pin="2180,600" x="780" y="230"/>
+      <circ-port dir="out" pin="2180,620" x="790" y="230"/>
+      <circ-port dir="out" pin="2180,640" x="800" y="230"/>
+      <circ-port dir="out" pin="2580,1080" x="670" y="170"/>
+      <circ-port dir="out" pin="2580,1100" x="680" y="170"/>
+      <circ-port dir="out" pin="2580,1120" x="690" y="170"/>
+      <circ-port dir="out" pin="2580,1140" x="700" y="170"/>
+      <circ-port dir="out" pin="2580,1160" x="670" y="230"/>
+      <circ-port dir="out" pin="2580,1180" x="680" y="230"/>
+      <circ-port dir="out" pin="2580,1200" x="690" y="230"/>
+      <circ-port dir="out" pin="2580,1300" x="720" y="170"/>
+      <circ-port dir="out" pin="2580,1320" x="730" y="170"/>
+      <circ-port dir="out" pin="2580,1340" x="740" y="170"/>
+      <circ-port dir="out" pin="2580,1360" x="750" y="170"/>
+      <circ-port dir="out" pin="2580,1380" x="720" y="230"/>
+      <circ-port dir="out" pin="2580,1400" x="730" y="230"/>
+      <circ-port dir="out" pin="2580,1420" x="740" y="230"/>
+      <circ-port dir="out" pin="2580,200" x="450" y="170"/>
+      <circ-port dir="out" pin="2580,220" x="460" y="170"/>
+      <circ-port dir="out" pin="2580,240" x="470" y="170"/>
+      <circ-port dir="out" pin="2580,260" x="480" y="170"/>
+      <circ-port dir="out" pin="2580,280" x="450" y="230"/>
+      <circ-port dir="out" pin="2580,300" x="460" y="230"/>
+      <circ-port dir="out" pin="2580,320" x="470" y="230"/>
+      <circ-port dir="out" pin="2580,420" x="500" y="170"/>
+      <circ-port dir="out" pin="2580,440" x="510" y="170"/>
+      <circ-port dir="out" pin="2580,460" x="520" y="170"/>
+      <circ-port dir="out" pin="2580,480" x="530" y="170"/>
+      <circ-port dir="out" pin="2580,500" x="500" y="230"/>
+      <circ-port dir="out" pin="2580,520" x="510" y="230"/>
+      <circ-port dir="out" pin="2580,540" x="520" y="230"/>
+      <circ-port dir="out" pin="2580,640" x="560" y="170"/>
+      <circ-port dir="out" pin="2580,660" x="570" y="170"/>
+      <circ-port dir="out" pin="2580,680" x="580" y="170"/>
+      <circ-port dir="out" pin="2580,700" x="590" y="170"/>
+      <circ-port dir="out" pin="2580,720" x="560" y="230"/>
+      <circ-port dir="out" pin="2580,740" x="570" y="230"/>
+      <circ-port dir="out" pin="2580,760" x="580" y="230"/>
+      <circ-port dir="out" pin="2580,860" x="610" y="170"/>
+      <circ-port dir="out" pin="2580,880" x="620" y="170"/>
+      <circ-port dir="out" pin="2580,900" x="630" y="170"/>
+      <circ-port dir="out" pin="2580,920" x="640" y="170"/>
+      <circ-port dir="out" pin="2580,940" x="610" y="230"/>
+      <circ-port dir="out" pin="2580,960" x="620" y="230"/>
+      <circ-port dir="out" pin="2580,980" x="630" y="230"/>
+      <circ-port dir="out" pin="260,1610" x="270" y="630"/>
+      <circ-port dir="out" pin="280,1170" x="270" y="520"/>
+      <circ-port dir="out" pin="300,930" x="270" y="420"/>
+      <circ-port dir="out" pin="320,420" x="270" y="130"/>
+      <circ-port dir="out" pin="700,1150" x="830" y="270"/>
+      <circ-port dir="out" pin="870,900" x="830" y="230"/>
+    </appear>
     <comp lib="0" loc="(1080,1420)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="west"/>
@@ -802,14 +936,14 @@
       <a name="appearance" val="logisim_evolution"/>
       <a name="trigger" val="falling"/>
     </comp>
-    <comp lib="9" loc="(1075,944)" name="Text">
+    <comp lib="9" loc="(1075,940)" name="Text">
       <a name="text" val="Stored Alarm Time"/>
     </comp>
-    <comp lib="9" loc="(1180,672)" name="Text">
+    <comp lib="9" loc="(1180,670)" name="Text">
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Current Time"/>
     </comp>
-    <comp lib="9" loc="(1213,1150)" name="Text">
+    <comp lib="9" loc="(1210,1150)" name="Text">
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Minutes"/>
     </comp>
@@ -817,11 +951,11 @@
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Time Remaining"/>
     </comp>
-    <comp lib="9" loc="(1574,669)" name="Text">
+    <comp lib="9" loc="(1570,665)" name="Text">
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Trigger"/>
     </comp>
-    <comp lib="9" loc="(1588,581)" name="Text">
+    <comp lib="9" loc="(1585,580)" name="Text">
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="12/24 Format"/>
     </comp>
@@ -841,11 +975,11 @@
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Alarm"/>
     </comp>
-    <comp lib="9" loc="(2050,583)" name="Text">
+    <comp lib="9" loc="(2050,580)" name="Text">
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="AM/PM"/>
     </comp>
-    <comp lib="9" loc="(2084,411)" name="Text">
+    <comp lib="9" loc="(2080,410)" name="Text">
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Hour Converter"/>
     </comp>
@@ -853,11 +987,11 @@
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Clock"/>
     </comp>
-    <comp lib="9" loc="(2702,271)" name="Text">
+    <comp lib="9" loc="(2700,270)" name="Text">
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Hours (tens)"/>
     </comp>
-    <comp lib="9" loc="(2709,921)" name="Text">
+    <comp lib="9" loc="(2705,920)" name="Text">
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Minutes (units)"/>
     </comp>
@@ -865,7 +999,7 @@
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Seconds (tens)"/>
     </comp>
-    <comp lib="9" loc="(2714,1366)" name="Text">
+    <comp lib="9" loc="(2710,1365)" name="Text">
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Seconds (units)"/>
     </comp>
@@ -873,7 +1007,7 @@
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Hours (units)"/>
     </comp>
-    <comp lib="9" loc="(2722,691)" name="Text">
+    <comp lib="9" loc="(2720,690)" name="Text">
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Minutes (tens)"/>
     </comp>
@@ -885,11 +1019,11 @@
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Clock"/>
     </comp>
-    <comp lib="9" loc="(857,93)" name="Text">
+    <comp lib="9" loc="(855,90)" name="Text">
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Clock/Alarm Selected"/>
     </comp>
-    <comp lib="9" loc="(881,1148)" name="Text">
+    <comp lib="9" loc="(880,1145)" name="Text">
       <a name="font" val="SansSerif bold 20"/>
       <a name="text" val="Seconds"/>
     </comp>
